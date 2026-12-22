@@ -5,7 +5,7 @@ This is the catalog that [Hyperion](https://github.com/hyperion-app/Hyperion) sh
 * [How to write an add-on](https://github.com/hyperion-app/Hyperion/blob/main/docs/addons.md)
 * [How to submit one](#submitting-an-add-on)
 
-You don't need the catalog to share an add-on. Anyone can install a `.hyperion` file by dragging it onto the Add-ons page.
+You don't need the catalog to share an add-on. Add the topic `hyperion-addon` to your repository, and it will show up in [the list of all add-ons](https://github.com/topics/hyperion-addon). Anyone can install a `.hyperion` file by opening it.
 
 ## Submitting an add-on
 
