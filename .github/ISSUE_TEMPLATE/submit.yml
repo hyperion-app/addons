@@ -1,0 +1,48 @@
+name: Submit an add-on
+description: A new add-on for the catalog, or a new version of one that is already there
+title: "Add-on: "
+labels: [submission]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read [the rules](https://github.com/hyperion-app/addons#submitting-an-add-on) first. Checking usually takes up to a few weeks, and not every add-on is accepted.
+  - type: input
+    id: repository
+    attributes:
+      label: Source code
+      placeholder: https://github.com/you/your-addon
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: Link to the .hyperion file in a release
+      placeholder: https://github.com/you/your-addon/releases/download/v1.0/your-addon.hyperion
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do?
+      description: For a new version, say what has changed.
+    validations:
+      required: true
+  - type: textarea
+    id: access
+    attributes:
+      label: Why does it need its permissions and servers?
+      description: One line for each. If it sends something to the internet, say exactly what.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you submit
+      options:
+        - label: I wrote this add-on or have the right to publish it
+          required: true
+        - label: The file is built from the source code in the repository
+          required: true
+        - label: I tested it in the latest version of Hyperion
+          required: true
